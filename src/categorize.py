@@ -1,12 +1,13 @@
 RULES = {
-    'groceries': ['trader joe', 'whole foods', 'aldi'],
-    'transit': ['metrocard', 'nyct', 'uber'],
-    'subscription': ['spotify', 'netflix', 'icloud'],
+    'groceries': ['trader joe', 'whole foods', 'aldi', 'key food'],
+    'transit': ['metrocard', 'nyct', 'uber', 'lyft'],
+    'subscription': ['spotify', 'netflix', 'icloud', 'youtube'],
     'housing': ['rent'],
     'utilities': ['con edison', 'verizon'],
-    'dining': ['sweetgreen', 'chipotle'],
+    'dining': ['sweetgreen', 'chipotle', 'restaurant'],
     'coffee': ['blue bottle', 'starbucks'],
-    'travel': ['airbnb', 'flight', 'delta'],
+    'travel': ['airbnb', 'flight', 'delta', 'jetblue'],
+    'household': ['amazon', 'target', 'ikea'],
 }
 
 def categorize(vendor: str, note: str = '') -> str:
