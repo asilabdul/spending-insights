@@ -3,7 +3,8 @@ from src.categorize import categorize
 
 def with_category(frame: pd.DataFrame) -> pd.DataFrame:
     out = frame.copy()
-    out['category'] = [categorize(v, n) for v, n in zip(out['vendor'], out.get('note', ''))]
+    notes = out['note'] if 'note' in out.columns else [''] * len(out)
+    out['category'] = [categorize(v, n) for v, n in zip(out['vendor'], notes)]
     return out
 
 def monthly(frame: pd.DataFrame) -> pd.DataFrame:
